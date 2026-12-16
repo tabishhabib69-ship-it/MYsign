@@ -13,7 +13,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,600;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <script>
 /* CONFIG: set apkUrl to the hosted APK file (e.g. a GitHub Releases link). */
-window.ISHARA={apkUrl:"",github:"https://github.com/wiru-tech",contact:""};
+window.ISHARA={apkUrl:"https://drive.usercontent.google.com/download?id=1RrGYJbqshW6XcQOi3lnDgb9aollM3Nu7&export=download&confirm=t",github:"https://github.com/wiru-tech",contact:""};
 </script>
 <style>
 :root{--bg:#0D0A2A;--ink:#F4F1FF;--mute:#A7A3CC;--champ:#B9A8FF;--blue:#5CD6E6;--pu:#7C5CFF;--mint:#2ED8A3;--or:#FF9F43;--line:rgba(185,168,255,.16);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -183,7 +183,7 @@ document.querySelectorAll('.fc').forEach(c=>{c.addEventListener('pointermove',e=
 })();
 /* ---------- links / download ---------- */
 const CFG=window.ISHARA;
-$('#apk').addEventListener('click',e=>{e.preventDefault();if(!CFG.apkUrl){toast('The ISHARA app is coming soon. Check back shortly!');return}window.open(CFG.apkUrl,'_blank','noopener')});
+document.querySelectorAll('.btn.dl').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();if(!CFG.apkUrl){toast('The ISHARA app is coming soon. Check back shortly!');return}toast('Downloading ISHARA…');location.href=CFG.apkUrl}));
 if(CFG.github)$('#gh').href=CFG.github;else $('#gh').parentNode.remove();if(CFG.contact)$('#ct').href='mailto:'+CFG.contact;else $('#ct').parentNode.remove();
 /* ---------- 3D hand ---------- */
 let sp=0,cv=$('#gl');
